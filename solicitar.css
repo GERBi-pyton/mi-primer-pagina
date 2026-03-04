@@ -1,0 +1,78 @@
+
+#Gerbi{
+    background-color: rgb(86, 79, 79);
+    color: white;
+    text-align: center;
+    border-radius: 40px;
+}
+
+p{
+    background-color: #111111;
+    color: aliceblue;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+body{ 
+    background-color: #878585;
+}
+
+
+#seccion-formulario{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+#formulario{
+    background-color: #ffffff34; 
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+input, textarea{
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    
+}
+
+
+button{
+    background-color: #333333;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #111111;
+}
